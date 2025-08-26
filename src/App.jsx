@@ -1,15 +1,18 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import React from 'react'
 import './App.css'
+import UserContext from './context/user-context'
+import Login from './components/login'
+import Profile from './components/profile'
+import UserContextProvider from './context/user-context-provider'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-    <h1>Mini Context api</h1>
-    </>
+    <UserContextProvider>
+    <h1>Mini context api</h1>
+    <Login />
+    <Profile />
+    </UserContextProvider>
   )
 }
 
